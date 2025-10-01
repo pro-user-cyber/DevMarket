@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI DevMart - AI Tools & Games Marketplace</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="AI DevMart: Your marketplace for cutting-edge AI tools and HTML5 games. Access Perplexity, Copilot, ChatGPT, and more.">
+    <meta name="keywords" content="AI tools, HTML5 games, ChatGPT, Copilot, Perplexity, AI apps">
+    <meta name="author" content="AI DevMart">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+    
+    <!-- Preconnect to external domains for performance -->
+    <link rel="preconnect" href="https://api.razorpay.com">
+    <link rel="preconnect" href="https://checkout.razorpay.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Trust & Security Badges (positioned fixed) -->
+    <div class="trust-badges">
+        <img src="assets/pci-dss.svg" alt="PCI DSS Compliant" title="PCI DSS Compliant">
+        <img src="assets/ssl-secured.svg" alt="SSL Secured" title="SSL Secured">
+    </div>
+
+    <!-- Header with Navigation -->
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/ai-devmart-logo.svg" alt="AI DevMart Logo">
+                </a>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#ai-tools">AI Tools</a></li>
+                    <li><a href="#games">Games</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="search-toggle" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <div class="user-account">
+                    <button class="login-btn">Login</button>
+                    <button class="signup-btn">Sign Up</button>
+                </div>
+                <div class="cart-icon">
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay">
+        <div class="search-container">
+            <input type="text" placeholder="Search AI tools, games, and more..." class="search-input">
+            <button class="search-close">×</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Discover & Master AI Tools</h1>
+                <p>Access the world's most powerful AI applications and play original HTML5 games in one platform</p>
+                <div class="hero-actions">
+                    <a href="#ai-tools" class="btn btn-primary">Explore AI Tools</a>
+                    <a href="#games" class="btn btn-secondary">Play Games</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Animated AI visualization placeholder -->
+                <div class="ai-visual"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Tools Section -->
+    <section id="ai-tools" class="ai-tools-section">
+        <div class="container">
+            <h2>Featured AI Tools</h2>
+            <div class="tools-grid">
+                <!-- Perplexity Tool Card -->
+                <div class="tool-card" data-tool="perplexity">
+                    <div class="tool-icon">
+                        <img src="assets/tools/perplexity-icon.svg" alt="Perplexity AI">
+                    </div>
+                    <h3>Perplexity AI</h3>
+                    <p>Real-time, source-cited answers with advanced research capabilities</p>
+                    <div class="tool-actions">
+                        <button class="btn-try-free">Try Free</button>
+                        <button class="btn-upgrade">Upgrade to Pro</button>
+                    </div>
+                    <div class="tool-pricing">
+                        <span class="hosting-fee">+ ₹10 hosting fee</span>
+                    </div>
+                </div>
+
+                <!-- Copilot Tool Card -->
+                <div class="tool-card" data-tool="copilot">
+                    <div class="tool-icon">
+                        <img src="assets/tools/copilot-icon.svg" alt="GitHub Copilot">
+                    </div>
+                    <h3>GitHub Copilot</h3>
+                    <p>AI pair programmer that suggests code and entire functions</p>
+                    <div class="tool-actions">
+                        <button class="btn-try-free">Try Free</button>
+                        <button class="btn-upgrade">Upgrade to Pro</button>
+                    </div>
+                    <div class="tool-pricing">
+                        <span class="hosting-fee">+ ₹10 hosting fee</span>
+                    </div>
+                </div>
+
+                <!-- Additional tool cards for ChatGPT, DuckDuckGo, Pika Labs, Ohara AI, Canva -->
+                <!-- Structure repeats with appropriate content for each tool -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section id="games" class="games-section">
+        <div class="container">
+            <h2>HTML5 Games</h2>
+            <div class="games-categories">
+                <button class="category-btn active" data-category="free">Free Games</button>
+                <button class="category-btn" data-category="premium">Premium Games</button>
+            </div>
+            
+            <div class="games-grid">
+                <!-- Free Games -->
+                <div class="game-card" data-game="ai-battle-arena" data-price="0">
+                    <div class="game-thumbnail">
+                        <img src="assets/games/ai-battle-arena.jpg" alt="AI Battle Arena">
+                        <div class="game-overlay">
+                            <button class="btn-play">Play Now</button>
+                        </div>
+                    </div>
+                    <h3>AI Battle Arena</h3>
+                    <p>Multiplayer strategy game with AI-powered opponents</p>
+                    <div class="game-price">Free</div>
+                </div>
+
+                <!-- Additional free and premium game cards -->
+            </div>
+            
+            <div class="games-topup">
+                <h3>Unlock All Free Games</h3>
+                <p>Get access to all our free HTML5 games with a one-time payment</p>
+                <button class="btn-topup" data-price="20">Buy Free Games Pack - ₹20</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Processing Section (Hidden until checkout) -->
+    <div id="payment-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Complete Purchase</h3>
+                <button class="modal-close">×</button>
+            </div>
+            <div class="modal-body">
+                <div class="order-summary">
+                    <!-- Dynamically populated with order details -->
+                </div>
+                <div class="payment-options">
+                    <button id="razorpay-btn" class="btn-payment">Pay with Razorpay</button>
+                    <!-- Additional payment options can be added here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>AI DevMart</h4>
+                    <p>Your marketplace for AI tools and HTML5 games</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#ai-tools">AI Tools</a></li>
+                        <li><a href="#games">Games</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AI DevMart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/payment.js"></script>
+    <script src="js/games.js"></script>
+    <script src="js/app-integration.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
